@@ -1,0 +1,2 @@
+# Online-voting-system-using-Java-collection-framework-
+Online Voting System is a Java-based application that allows users to vote for their preferred candidates electronically. It uses the Java Collection Framework to store and manage voter details, candidate information, and voting results. Main Features: Voter Registration: Stores voter details using collections. Candidate Management: Maintains a lis
